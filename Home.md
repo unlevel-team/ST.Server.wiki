@@ -7,6 +7,8 @@ The ST Server is the part of the 'ST system' where 'ST Nodes' are connected.
 
 Used for manage 'ST Network', provides control messages to 'ST Nodes'.
 
+Could be administrated by HTTP/Rest-JSON service.
+
 
 ## Logic diagrams
 
@@ -28,7 +30,7 @@ Definition of messages protocol.
 {serviceSocket = 127.0.0.1:5675}
 * GET http://serviceSocket/Nodes/
 * GET http://serviceSocket/Nodes/List/
-* GET http://serviceSocket/Nodes/{nodeID}/shutdown
+* GET http://serviceSocket/Nodes/`**{nodeID}**`/shutdown
 * GET http://serviceSocket/Sensors/
 * GET http://serviceSocket/Sensors/List/
 * GET http://serviceSocket/Sensors/{nodeID.sensorID}/start
