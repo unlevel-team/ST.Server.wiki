@@ -1,5 +1,5 @@
-# STServer wiki!
-
+# SomeThings Server wiki!
+Open source IoT network and framework...
 
 ## Logic diagrams
 
