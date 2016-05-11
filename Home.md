@@ -1,6 +1,13 @@
 # SomeThings Server wiki!
 Open source IoT network and framework...
 
+
+## About ST Server 
+The ST Server is the part of the 'ST system' where 'ST Nodes' are connected.
+
+Used for manage 'ST Network', provides control messages to 'ST Nodes'.
+
+
 ## Logic diagrams
 
 [TS Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
