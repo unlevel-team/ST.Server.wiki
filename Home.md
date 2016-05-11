@@ -37,11 +37,11 @@ CLI (ctrl+C to exit)
 ### COM messages 
 Definition of protocol messages.
 
-[Sensor control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKR3JiY29uTEE3ekU)
+[Sensor control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKWlZKVF8xb21CSms)
 
-[Actuator control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKcHBHZVlSWGEwYms)
+[Actuator control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
 
-[Net control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKVURldWtJUlJERUE)
+[Net control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKYWIzUHRjd1BYMVU)
 
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
