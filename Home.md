@@ -1,4 +1,4 @@
-Welcome to the STServer wiki!
+## STServer wiki!
 
 
 [TS Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
@@ -6,7 +6,7 @@ Welcome to the STServer wiki!
 [ST Server class diagram](https://drive.google.com/file/d/0B1HZESdjmulKTTJOVHdTQVBGdkU/view?usp=sharing)
 
 
-## HTTP/REST Service: (JSON Responses)
+### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
 * GET http://serviceSocket/Nodes/
 * GET http://serviceSocket/Nodes/List/
@@ -21,5 +21,8 @@ Welcome to the STServer wiki!
 * GET http://serviceSocket/Actuators/{nodeID.actuatorID}/start
 * GET http://serviceSocket/Actuators/{nodeID.actuatorID}/stop
 * GET http://serviceSocket/Actuators/{nodeID}/turnOffActuators
-
+* GET http://serviceSocket/Net/Nodes/list
+* GET http://serviceSocket/Net/Nodes/{nodeID}/list
+* GET http://serviceSocket/Net/Nodes/{nodeID}/create/{channelID}/{mode}
+* GET http://serviceSocket/Net/Nodes/{nodeID}/delete/{channelID}
 
