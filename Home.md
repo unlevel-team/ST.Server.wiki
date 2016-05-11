@@ -66,21 +66,36 @@ Definition of protocol messages.
 
 ### Examples:
 
-http://127.0.0.1:5675/Sensors/Node01.dummy01/start/
-http://127.0.0.1:5675/Sensors/Node01.dummy01/stop/
-http://127.0.0.1:5675/Sensors/Node01/turnOffSensors
-http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
-http://127.0.0.1:5675/Actuators/Node01.dummy01/stop/
-http://127.0.0.1:5675/Actuators/Node01/turnOffActuators
-http://127.0.0.1:5675/Nodes/Node01/shutdown
-http://127.0.0.1:5675/Net/Nodes/
-http://127.0.0.1:5675/Net/Nodes/list
-http://127.0.0.1:5675/Net/Nodes/Node01/create/dummy01/in
-http://127.0.0.1:5675/Net/Nodes/Node01/create/dummy02/out
-http://127.0.0.1:5675/Net/Nodes/Node01/list
-http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy01
-http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy02
-http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy01
-http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
+* http://127.0.0.1:5675/Sensors/Node01.dummy01/start/
+
+* http://127.0.0.1:5675/Sensors/Node01.dummy01/stop/
+
+* http://127.0.0.1:5675/Sensors/Node01/turnOffSensors
+
+* http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
+
+* http://127.0.0.1:5675/Actuators/Node01.dummy01/stop/
+
+* http://127.0.0.1:5675/Actuators/Node01/turnOffActuators
+
+* http://127.0.0.1:5675/Nodes/Node01/shutdown
+
+* http://127.0.0.1:5675/Net/Nodes/
+
+* http://127.0.0.1:5675/Net/Nodes/list
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/create/dummy01/in
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/create/dummy02/out
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/list
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy01
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy02
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy01
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
 
 
