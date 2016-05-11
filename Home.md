@@ -6,6 +6,15 @@
 [ST Server class diagram](https://drive.google.com/file/d/0B1HZESdjmulKTTJOVHdTQVBGdkU/view?usp=sharing)
 
 
+### COM messages 
+Definition of messages protocol.
+
+[Sensor control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKR3JiY29uTEE3ekU)
+
+[Actuator control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKcHBHZVlSWGEwYms)
+
+[Net control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKVURldWtJUlJERUE)
+
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
 * GET http://serviceSocket/Nodes/
@@ -25,4 +34,3 @@
 * GET http://serviceSocket/Net/Nodes/{nodeID}/list
 * GET http://serviceSocket/Net/Nodes/{nodeID}/create/{channelID}/{mode}
 * GET http://serviceSocket/Net/Nodes/{nodeID}/delete/{channelID}
-
