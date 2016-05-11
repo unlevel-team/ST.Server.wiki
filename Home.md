@@ -62,3 +62,14 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}`**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/delete/`{channelID}`**
+
+
+### Examples:
+
+http://127.0.0.1:5675/Sensors/Node01.dummy01/start/
+http://127.0.0.1:5675/Sensors/Node01.dummy01/stop/
+http://127.0.0.1:5675/Sensors/Node01/turnOffSensors
+http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
+http://127.0.0.1:5675/Actuators/Node01.dummy01/stop/
+http://127.0.0.1:5675/Actuators/Node01/turnOffActuators
+http://127.0.0.1:5675/Nodes/Node01/shutdown
