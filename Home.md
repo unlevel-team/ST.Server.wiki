@@ -28,13 +28,13 @@ Definition of messages protocol.
 
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
-* GET http://serviceSocket/Nodes/
-* GET http://serviceSocket/Nodes/List/
-* GET http://serviceSocket/Nodes/`{nodeID}`/shutdown
-* GET http://serviceSocket/Sensors/
-* GET http://serviceSocket/Sensors/List/
-* GET http://serviceSocket/Sensors/`{nodeID.sensorID}`/start
-* GET http://serviceSocket/Sensors/`{nodeID.sensorID}`/stop
+* GET http://serviceSocket/**Nodes/**
+* GET http://serviceSocket/**Nodes/List/**
+* GET http://serviceSocket/**Nodes/`{nodeID}`/shutdown**
+* GET http://serviceSocket/**Sensors/**
+* GET http://serviceSocket/**Sensors/List/**
+* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/start**
+* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/stop**
 * GET http://serviceSocket/Sensors/`{nodeID}`/turnOffSensors
 * GET http://serviceSocket/Actuators/
 * GET http://serviceSocket/Actuators/List/
