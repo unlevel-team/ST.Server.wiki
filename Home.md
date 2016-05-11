@@ -13,17 +13,23 @@ Could be administrated by HTTP/Rest-JSON service.
 ## How to
 
 1. Only sometimes... update required NodeJS modules
-npm update
+
+`npm update`
 
 2. Update configuration (or not)
+
 at `conf/serverconfig.json`
 
-3. npm start
+3. `npm start`
+
 CLI (ctrl+C to exit)
-help: for Help
-nodeslist: for view the list of OCNodes
-sensorslist: for view the list of OCSensors
-actuatorslist: for view the list of OCActuators
+
+* help: for Help
+* nodeslist: for view the list of OCNodes
+* sensorslist: for view the list of OCSensors
+* actuatorslist: for view the list of OCActuators
+
+
 ## Logic diagrams
 
 [TS Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
