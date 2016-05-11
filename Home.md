@@ -43,5 +43,5 @@ Definition of messages protocol.
 * GET http://serviceSocket/**Actuators/`{nodeID}`/turnOffActuators**
 * GET http://serviceSocket/**Net/Nodes/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/list**
-* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}**`
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}`**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/delete/`{channelID}`**
