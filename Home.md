@@ -31,7 +31,7 @@ CLI (ctrl+C to exit)
 
 [ST Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
-[ST Server class diagram](https://drive.google.com/file/d/0B1HZESdjmulKTTJOVHdTQVBGdkU/view?usp=sharing)
+[ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKZFgtdmw3bmhkN28)
 
 
 ### COM messages 
