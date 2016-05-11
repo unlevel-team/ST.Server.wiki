@@ -1,5 +1,7 @@
-## STServer wiki!
+# STServer wiki!
 
+
+## Logic diagrams
 
 [TS Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
