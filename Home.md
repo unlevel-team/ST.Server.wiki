@@ -29,13 +29,13 @@ CLI (ctrl+C to exit)
 
 ## Logic diagrams
 
-[TS Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
+[ST Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
 [ST Server class diagram](https://drive.google.com/file/d/0B1HZESdjmulKTTJOVHdTQVBGdkU/view?usp=sharing)
 
 
 ### COM messages 
-Definition of messages protocol.
+Definition of protocol messages.
 
 [Sensor control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKR3JiY29uTEE3ekU)
 
