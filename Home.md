@@ -73,8 +73,6 @@ Definition of protocol messages.
   POST.body:
 
   {
-    "nodeID": "**`{nodeID}`**",
-    "channelID": "**`{channelID}`**",
     "options": {
       "netLocation": "**`{netLocation}`**",
        "socketPort": **`{socketPort}`**,
