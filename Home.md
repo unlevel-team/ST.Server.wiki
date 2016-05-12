@@ -64,15 +64,16 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/delete/`{channelID}`**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
+
 `{
-  "nodeID": "Node01",
-  "channelID": "dummy01",
+  "nodeID": "**{nodeID}**",
+  "channelID": "**{channelID}**",
   "options": {
-    "netLocation": "127.0.0.1",
-     "socketPort": "5679",
-    "loopTime": "123"
+    "netLocation": "**{netLocation}**",
+     "socketPort": "**{socketPort}**",
+    "loopTime": "**{loopTime}**"
   }
-}'
+}`
 
 ### Examples:
 
