@@ -65,7 +65,9 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
-> {
+** Post.body **
+
+{
   "nodeID": "**`{nodeID}`**",
   "channelID": "**`{channelID}`**",
   "options": {
@@ -74,6 +76,7 @@ Definition of protocol messages.
     "loopTime": "**`{loopTime}`**"
   }
 }
+
 
 ### Examples:
 
@@ -108,5 +111,4 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy01
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
-
 
