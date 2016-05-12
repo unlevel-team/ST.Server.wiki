@@ -65,13 +65,13 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
-{
+> {
   "nodeID": "**`{nodeID}`**",
-  "channelID": "**{channelID}**",
+  "channelID": "**`{channelID}`**",
   "options": {
-    "netLocation": "**{netLocation}**",
-     "socketPort": "**{socketPort}**",
-    "loopTime": "**{loopTime}**"
+    "netLocation": "**`{netLocation}`**",
+     "socketPort": "**`{socketPort}`**",
+    "loopTime": "**`{loopTime}`**"
   }
 }
 
