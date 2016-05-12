@@ -41,7 +41,7 @@ Definition of protocol messages.
 
 [Actuator control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
 
-[Net control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKYWIzUHRjd1BYMVU)
+[Node control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
 
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
@@ -132,4 +132,3 @@ Definition of protocol messages.
       "loopTime": "123"
     }
   }`
-
