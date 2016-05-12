@@ -65,17 +65,16 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
-> ** Post.body **
-
-{
-  "nodeID": "**`{nodeID}`**",
-  "channelID": "**`{channelID}`**",
-  "options": {
-    "netLocation": "**`{netLocation}`**",
-     "socketPort": "**`{socketPort}`**",
-    "loopTime": "**`{loopTime}`**"
+  ** Post.body **
+  {
+    "nodeID": "**`{nodeID}`**",
+    "channelID": "**`{channelID}`**",
+    "options": {
+      "netLocation": "**`{netLocation}`**",
+       "socketPort": "**`{socketPort}`**",
+      "loopTime": "**`{loopTime}`**"
+    }
   }
-}
 
 
 ### Examples:
