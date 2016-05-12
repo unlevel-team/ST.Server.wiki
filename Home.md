@@ -65,9 +65,9 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
-  **POST.body**
+  `Content-Type: application/json`   
 
-  `Content-Type: application/json` 
+  **POST.body**
 
   {
     "nodeID": "**`{nodeID}`**",
@@ -113,4 +113,3 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy01
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
-
