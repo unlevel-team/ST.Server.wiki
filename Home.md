@@ -66,6 +66,9 @@ Definition of protocol messages.
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
   **POST.body**
+
+  `Content-Type: application/json` 
+
   {
     "nodeID": "**`{nodeID}`**",
     "channelID": "**`{channelID}`**",
