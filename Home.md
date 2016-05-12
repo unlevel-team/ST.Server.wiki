@@ -65,7 +65,7 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
-** Post.body **
+> ** Post.body **
 
 {
   "nodeID": "**`{nodeID}`**",
