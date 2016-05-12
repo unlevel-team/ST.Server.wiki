@@ -61,13 +61,16 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}`**
+
+  GET.params.mode: `'in'`, `'out'` 
+
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/delete/`{channelID}`**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 * POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
 
   `Content-Type: application/json`   
 
-  **POST.body**
+  POST.body:
 
   {
     "nodeID": "**`{nodeID}`**",
