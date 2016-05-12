@@ -122,8 +122,6 @@ Definition of protocol messages.
   `Content-Type: application/json`
 
   `{
-    "nodeID": "Node01",
-    "channelID": "dummy02",
     "options": {
       "netLocation": "127.0.0.1",
       "socketPort": "5679",
