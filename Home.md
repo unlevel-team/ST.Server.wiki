@@ -62,7 +62,17 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}`**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/delete/`{channelID}`**
-
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
+* POST http://serviceSocket/**Net/Nodes/`{nodeID}`/options/`{channelID}`**
+`{
+  "nodeID": "Node01",
+  "channelID": "dummy01",
+  "options": {
+    "netLocation": "127.0.0.1",
+     "socketPort": "5679",
+    "loopTime": "123"
+  }
+}'
 
 ### Examples:
 
