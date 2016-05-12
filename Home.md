@@ -118,16 +118,18 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
 
 * POST /Net/Nodes/Node01/options/dummy01 HTTP/1.1
-Host: 127.0.0.1:5675
 
-Content-Type: application/json
+  `Host: 127.0.0.1:5675`
 
-{
-  "nodeID": "Node01",
-  "channelID": "dummy01",
-  "options": {
-    "netLocation": "127.0.0.1",
-     "socketPort": "5679",
-    "loopTime": "123"
+  `Content-Type: application/json`
+
+  {
+    "nodeID": "Node01",
+    "channelID": "dummy01",
+    "options": {
+      "netLocation": "127.0.0.1",
+      "socketPort": "5679",
+      "loopTime": "123"
+    }
   }
-}
+
