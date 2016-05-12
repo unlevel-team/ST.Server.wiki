@@ -77,8 +77,8 @@ Definition of protocol messages.
     "channelID": "**`{channelID}`**",
     "options": {
       "netLocation": "**`{netLocation}`**",
-       "socketPort": "**`{socketPort}`**",
-      "loopTime": "**`{loopTime}`**"
+       "socketPort": **`{socketPort}`**,
+      "loopTime": **`{loopTime}`**
     }
   }
 
