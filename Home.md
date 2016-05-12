@@ -123,7 +123,7 @@ Definition of protocol messages.
 
   `Content-Type: application/json`
 
-  {
+  `{
     "nodeID": "Node01",
     "channelID": "dummy01",
     "options": {
@@ -131,5 +131,5 @@ Definition of protocol messages.
       "socketPort": "5679",
       "loopTime": "123"
     }
-  }
+  }`
 
