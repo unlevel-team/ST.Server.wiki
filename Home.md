@@ -73,8 +73,8 @@ Definition of protocol messages.
   {
     "options": {
       "netLocation": "`{netLocation}`",
-      "socketPort": "`{socketPort}`",
-      "loopTime": "`{loopTime}`"
+      "socketPort": `{socketPort}`,
+      "loopTime": `{loopTime}`
     }
   }
   
@@ -116,8 +116,8 @@ Definition of protocol messages.
   `{
     "options": {
       "netLocation": "127.0.0.1",
-      "socketPort": "5679",
-      "loopTime": "123"
+      "socketPort": 5679,
+      "loopTime": 123
     }
   }`
 
