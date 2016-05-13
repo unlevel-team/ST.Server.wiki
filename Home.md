@@ -134,3 +134,5 @@ Definition of protocol messages.
 * [On Using JSON-LD to Create Evolvable RESTful Services (www.markus-lanthaler.com)](http://www.markus-lanthaler.com/research/on-using-json-ld-to-create-evolvable-restful-services.pdf)
 
 * [Semantic Web (wikipedia)](https://en.wikipedia.org/wiki/Semantic_Web)
+
+* [Semantic Sensor Web (wikipedia)](https://en.wikipedia.org/wiki/Semantic_Sensor_Web)
