@@ -127,3 +127,8 @@ Definition of protocol messages.
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy02
 
+
+
+## References
+
+* [On Using JSON-LD to Create Evolvable RESTful Services (www.markus-lanthaler.com)](http://www.markus-lanthaler.com/research/on-using-json-ld-to-create-evolvable-restful-services.pdf)
