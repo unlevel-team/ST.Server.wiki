@@ -50,6 +50,7 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Nodes/`{nodeID}`/shutdown**
 * GET http://serviceSocket/**Sensors/**
 * GET http://serviceSocket/**Sensors/List/**
+* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/options**
 * GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/start**
 * GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/stop**
 * GET http://serviceSocket/**Sensors/`{nodeID}`/turnOffSensors**
