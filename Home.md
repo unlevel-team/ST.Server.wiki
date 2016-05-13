@@ -93,11 +93,34 @@ Definition of protocol messages.
 
 ### Examples:
 
+* http://127.0.0.1:5675/Sensors/list/
+
+* http://127.0.0.1:5675/Sensors/Node01.dummy01/options/
+
+* POST /Sensors/Node01.dummy01/options HTTP/1.1
+
+  `Host: 127.0.0.1:5675`
+
+  `Content-Type: application/json`
+
+  `{
+    "options": {
+      "loopTime": 300,
+      "engineOptions": {
+        "ticks": 3,
+        "showTime": false,
+        "showDeltaTime": true
+      }
+    }
+  }`
+
 * http://127.0.0.1:5675/Sensors/Node01.dummy01/start/
 
 * http://127.0.0.1:5675/Sensors/Node01.dummy01/stop/
 
 * http://127.0.0.1:5675/Sensors/Node01/turnOffSensors
+
+* http://127.0.0.1:5675/Actuators/list/
 
 * http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
 
