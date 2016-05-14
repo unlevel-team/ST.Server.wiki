@@ -134,6 +134,25 @@ Definition of protocol messages.
 
 * http://127.0.0.1:5675/Actuators/list/
 
+* http://127.0.0.1:5675/Actuators/Node01.dummy01/options/
+
+* POST /Actuators/Node01.dummy01/options HTTP/1.1
+
+  `Host: 127.0.0.1:5675`
+
+  `Content-Type: application/json`
+
+  `{
+    "options": {
+      "loopTime": 150,
+      "engineOptions": {
+        "ticks": 2,
+        "showTime": false,
+        "showDeltaTime": true
+      }
+    }
+  }`
+
 * http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
 
 * http://127.0.0.1:5675/Actuators/Node01.dummy01/stop/
