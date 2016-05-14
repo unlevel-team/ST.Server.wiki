@@ -67,6 +67,18 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Sensors/`{nodeID}`/turnOffSensors**
 * GET http://serviceSocket/**Actuators/**
 * GET http://serviceSocket/**Actuators/List/**
+* GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/options**
+* POST http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/options**
+  
+ `Content-Type: application/json`
+
+  {
+   "options": {
+      "loopTime": `{loopTime}`,
+      "engineOptions": `{engineOptions}`
+    }
+  }
+
 * GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/start**
 * GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/stop**
 * GET http://serviceSocket/**Actuators/`{nodeID}`/turnOffActuators**
