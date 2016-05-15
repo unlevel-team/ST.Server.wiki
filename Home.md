@@ -12,8 +12,11 @@ Could be administrated by HTTP/REST-JSON service.
 
 ## How to
 
-1. Only sometimes... update required NodeJS modules
-`npm update`
+
+1. Only sometimes... update required NodeJS modules 
+ `npm update`
+
+ `npm update --production` for production environments... 
 
 2. Update configuration (or not)
 at `conf/serverconfig.json`
