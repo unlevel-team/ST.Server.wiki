@@ -32,7 +32,7 @@ CLI (ctrl+C to exit)
 
 ## Logic diagrams
 
-[ST Server component diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
+[ST Server component diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
 [ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKZFgtdmw3bmhkN28)
 
