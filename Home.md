@@ -30,6 +30,13 @@ CLI (ctrl+C to exit)
 * actuatorslist: for view the list of Actuators
 
 
+### How to dev...
+
+1. `npm run startdev` for run the ES6 code at `/lib`
+
+2. `npm run toES5` for transpile to ES5 at `/lib_es5`
+
+
 ## Logic diagrams
 
 [ST Server component diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
