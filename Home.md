@@ -205,3 +205,6 @@ Definition of protocol messages.
 * [Semantic Web (wikipedia)](https://en.wikipedia.org/wiki/Semantic_Web)
 
 * [Semantic Sensor Web (wikipedia)](https://en.wikipedia.org/wiki/Semantic_Sensor_Web)
+
+
+* [Open connectivity group (openconnectivity.org)](http://openconnectivity.org/)
