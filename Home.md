@@ -206,5 +206,7 @@ Definition of protocol messages.
 
 * [Semantic Sensor Web (wikipedia)](https://en.wikipedia.org/wiki/Semantic_Sensor_Web)
 
-
 * [Open connectivity group (openconnectivity.org)](http://openconnectivity.org/)
+
+* [IoTivity is an open source software framework to address the emerging needs of the Internet of Things. (iotivity.org)](https://www.iotivity.org/)
+
