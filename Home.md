@@ -9,9 +9,10 @@ Used for manage 'ST Network', provides control messages to 'ST Nodes'.
 
 Could be administrated by HTTP/REST-JSON service.
 
+> [SomeThings Node](https://drive.google.com/open?id=0B1HZESdjmulKaW5FbGI0Q2hXZkk)
+
 
 ## How to
-
 
 1. Only sometimes... update required NodeJS modules 
  `npm update`
