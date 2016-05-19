@@ -55,6 +55,8 @@ Definition of protocol messages.
 
 [ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKS2RaWnhqZWRtTEU)
 
+[ST Network Bind Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKTHJoUEZxX3hzZ28)
+
 
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
@@ -219,4 +221,3 @@ Definition of protocol messages.
 * [Open connectivity group (openconnectivity.org)](http://openconnectivity.org/)
 
 * [IoTivity is an open source software framework to address the emerging needs of the Internet of Things. (iotivity.org)](https://www.iotivity.org/)
-
