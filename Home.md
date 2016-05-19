@@ -47,11 +47,11 @@ CLI (ctrl+C to exit)
 ### COM messages 
 Definition of protocol messages.
 
-[Sensor control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKWlZKVF8xb21CSms)
+[Sensor Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKWlZKVF8xb21CSms)
 
-[Actuator control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
+[Actuator Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
 
-[Node control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
+[Node Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
 
 [ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKS2RaWnhqZWRtTEU)
 
