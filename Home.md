@@ -53,6 +53,9 @@ Definition of protocol messages.
 
 [Node control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
 
+[ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKS2RaWnhqZWRtTEU)
+
+
 ### HTTP/REST Service: (JSON Responses)
 {serviceSocket = 127.0.0.1:5675}
 * GET http://serviceSocket/**Nodes/**
