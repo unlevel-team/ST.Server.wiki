@@ -44,7 +44,7 @@ CLI (ctrl+C to exit)
 
 [ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKZFgtdmw3bmhkN28)
 
-[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKSjE1c0o5X2wwdnc)
+[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKWVhmSGVoMWtSdWc)
 
 ### COM messages 
 Definition of protocol messages.
