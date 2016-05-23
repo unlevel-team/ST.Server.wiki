@@ -9,7 +9,7 @@ Used for manage 'ST Network', provides control messages to 'ST Nodes'.
 
 Could be administrated by HTTP/REST-JSON service.
 
-> [SomeThings Node](https://github.com/unlevel-team/STNode)
+> [SomeThings Node](https://github.com/unlevel-team/ST.Node)
 
 
 ## How to
