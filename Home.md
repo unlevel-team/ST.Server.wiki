@@ -10,7 +10,8 @@ Used for manage 'ST Network', provides control messages to 'ST Nodes'.
 Could be administrated by HTTP/REST-JSON service.
 
 > [SomeThings Node](https://github.com/unlevel-team/ST.Node)
-
+> 
+> [SomeThings Network](https://github.com/unlevel-team/ST.Network)
 
 ## How to
 
@@ -44,7 +45,6 @@ CLI (ctrl+C to exit)
 
 [ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKZFgtdmw3bmhkN28)
 
-[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKWVhmSGVoMWtSdWc)
 
 ### COM messages 
 Definition of protocol messages.
@@ -54,10 +54,6 @@ Definition of protocol messages.
 [Actuator Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
 
 [Node Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
-
-[ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKS2RaWnhqZWRtTEU)
-
-[ST Network Bind Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKTHJoUEZxX3hzZ28)
 
 
 ### HTTP/REST Service: (JSON Responses)
