@@ -5,7 +5,7 @@ Open source IoT network and framework...
 ## About ST Server 
 The ST Server is the part of the 'ST system' where 'ST Nodes' are connected.
 
-Used for manage 'ST Network', provides control messages to 'ST Nodes'.
+Use 'ST Network' for provide control messages to 'ST Nodes'.
 
 Could be administrated by HTTP/REST-JSON service.
 
