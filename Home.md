@@ -43,17 +43,17 @@ CLI (ctrl+C to exit)
 
 [ST Server components diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
-[ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKYktGU2RIUHBfRG8)
+[ST Server class diagram](https://drive.google.com/open?id=0B1HZESdjmulKUVFCSTFWRzVueEU)
 
 
 ### COM messages 
 Definition of protocol messages.
 
+[Node Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
+
 [Sensor Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKWlZKVF8xb21CSms)
 
 [Actuator Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
-
-[Node Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKX3ZfUHo3aUZnenc)
 
 
 ### HTTP/REST Service: (JSON Responses)
