@@ -115,6 +115,11 @@ Definition of protocol messages.
     }
   }
   
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/control/`{channelID}`/init**
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/control/`{channelID}`/close**
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/control/`{channelID}`/start**
+* GET http://serviceSocket/**Net/Nodes/`{nodeID}`/control/`{channelID}`/stop**
+
 
 ### Examples:
 
@@ -201,6 +206,14 @@ Definition of protocol messages.
   }`
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy02
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/control/dummy01/init
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/control/dummy01/start
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/control/dummy01/stop
+
+* http://127.0.0.1:5675/Net/Nodes/Node01/control/dummy01/close
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/delete/dummy01
 
