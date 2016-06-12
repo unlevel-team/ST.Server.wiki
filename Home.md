@@ -236,5 +236,5 @@ Definition of protocol messages.
 
 ## Related projects
 
-[https://github.com/w3c/web-of-things-framework Web of Things Framework for NodeJS (github.com)]
+* [Web of Things Framework for NodeJS (github.com)](https://github.com/w3c/web-of-things-framework)
 
