@@ -232,3 +232,9 @@ Definition of protocol messages.
 * [Open connectivity group (openconnectivity.org)](http://openconnectivity.org/)
 
 * [IoTivity is an open source software framework to address the emerging needs of the Internet of Things. (iotivity.org)](https://www.iotivity.org/)
+
+
+## Related projects
+
+[https://github.com/w3c/web-of-things-framework Web of Things Framework for NodeJS (github.com)]
+
