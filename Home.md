@@ -242,5 +242,5 @@ Definition of protocol messages.
 
 * [Framework for IoT gateways (www.eclipse.org)](https://www.eclipse.org/kura/)
 
-* [IoT Eclipse.org - Open Source for IoT](http://iot.eclipse.org/)
+* [IoT Eclipse.org - Open Source for IoT (iot.eclipse.org)](http://iot.eclipse.org/)
 
