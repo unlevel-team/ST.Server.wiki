@@ -238,3 +238,5 @@ Definition of protocol messages.
 
 * [Web of Things Framework for NodeJS (github.com)](https://github.com/w3c/web-of-things-framework)
 
+* [Framework for building smart home solutions (www.eclipse.org)](https://www.eclipse.org/smarthome/)
+
