@@ -240,3 +240,7 @@ Definition of protocol messages.
 
 * [Framework for building smart home solutions (www.eclipse.org)](https://www.eclipse.org/smarthome/)
 
+* [Framework for IoT gateways (www.eclipse.org)](https://www.eclipse.org/kura/)
+
+* [IoT Eclipse.org - Open Source for IoT](http://iot.eclipse.org/)
+
