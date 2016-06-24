@@ -61,10 +61,10 @@ Definition of protocol messages.
 * GET http://serviceSocket/**Nodes/**
 * GET http://serviceSocket/**Nodes/List/**
 * GET http://serviceSocket/**Nodes/`{nodeID}`/shutdown**
-* GET http://serviceSocket/**Sensors/**
-* GET http://serviceSocket/**Sensors/List/**
-* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/options**
-* POST http://serviceSocket/**Sensors/`{nodeID.sensorID}`/options**
+* GET http://serviceSocket/**ngn/Sensors/**
+* GET http://serviceSocket/**ngn/Sensors/List/**
+* GET http://serviceSocket/**ngn/Sensors/`{nodeID.sensorID}`/options**
+* POST http://serviceSocket/**ngn/Sensors/`{nodeID.sensorID}`/options**
   
  `Content-Type: application/json`
 
@@ -75,13 +75,13 @@ Definition of protocol messages.
     }
   }
 
-* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/start**
-* GET http://serviceSocket/**Sensors/`{nodeID.sensorID}`/stop**
-* GET http://serviceSocket/**Sensors/`{nodeID}`/turnOffSensors**
-* GET http://serviceSocket/**Actuators/**
-* GET http://serviceSocket/**Actuators/List/**
-* GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/options**
-* POST http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/options**
+* GET http://serviceSocket/**ngn/Sensors/`{nodeID.sensorID}`/start**
+* GET http://serviceSocket/**ngn/Sensors/`{nodeID.sensorID}`/stop**
+* GET http://serviceSocket/**ngn/Sensors/`{nodeID}`/turnOffSensors**
+* GET http://serviceSocket/**ngn/Actuators/**
+* GET http://serviceSocket/**ngn/Actuators/List/**
+* GET http://serviceSocket/**ngn/Actuators/`{nodeID.actuatorID}`/options**
+* POST http://serviceSocket/**ngn/Actuators/`{nodeID.actuatorID}`/options**
   
  `Content-Type: application/json`
 
@@ -92,9 +92,9 @@ Definition of protocol messages.
     }
   }
 
-* GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/start**
-* GET http://serviceSocket/**Actuators/`{nodeID.actuatorID}`/stop**
-* GET http://serviceSocket/**Actuators/`{nodeID}`/turnOffActuators**
+* GET http://serviceSocket/**ngn/Actuators/`{nodeID.actuatorID}`/start**
+* GET http://serviceSocket/**ngn/Actuators/`{nodeID.actuatorID}`/stop**
+* GET http://serviceSocket/**ngn/Actuators/`{nodeID}`/turnOffActuators**
 * GET http://serviceSocket/**Net/Nodes/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/list**
 * GET http://serviceSocket/**Net/Nodes/`{nodeID}`/create/`{channelID}`/`{mode}`**
@@ -123,11 +123,11 @@ Definition of protocol messages.
 
 ### Examples:
 
-* http://127.0.0.1:5675/Sensors/list/
+* http://127.0.0.1:5675/ngn/Sensors/list/
 
-* http://127.0.0.1:5675/Sensors/Node01.dummy01/options/
+* http://127.0.0.1:5675/ngn/Sensors/Node01.dummy01/options/
 
-* POST /Sensors/Node01.dummy01/options HTTP/1.1
+* POST /ngn/Sensors/Node01.dummy01/options HTTP/1.1
 
   `Host: 127.0.0.1:5675`
 
@@ -144,17 +144,17 @@ Definition of protocol messages.
     }
   }`
 
-* http://127.0.0.1:5675/Sensors/Node01.dummy01/start/
+* http://127.0.0.1:5675/ngn/Sensors/Node01.dummy01/start/
 
-* http://127.0.0.1:5675/Sensors/Node01.dummy01/stop/
+* http://127.0.0.1:5675/ngn/Sensors/Node01.dummy01/stop/
 
-* http://127.0.0.1:5675/Sensors/Node01/turnOffSensors
+* http://127.0.0.1:5675/ngn/Sensors/Node01/turnOffSensors
 
-* http://127.0.0.1:5675/Actuators/list/
+* http://127.0.0.1:5675/ngn/Actuators/list/
 
-* http://127.0.0.1:5675/Actuators/Node01.dummy01/options/
+* http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/options/
 
-* POST /Actuators/Node01.dummy01/options HTTP/1.1
+* POST /ngn/Actuators/Node01.dummy01/options HTTP/1.1
 
   `Host: 127.0.0.1:5675`
 
@@ -171,11 +171,11 @@ Definition of protocol messages.
     }
   }`
 
-* http://127.0.0.1:5675/Actuators/Node01.dummy01/start/
+* http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/start/
 
-* http://127.0.0.1:5675/Actuators/Node01.dummy01/stop/
+* http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/stop/
 
-* http://127.0.0.1:5675/Actuators/Node01/turnOffActuators
+* http://127.0.0.1:5675/ngn/Actuators/Node01/turnOffActuators
 
 * http://127.0.0.1:5675/Nodes/Node01/shutdown
 
