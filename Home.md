@@ -9,9 +9,12 @@ Use 'ST Network' for provide control messages to 'ST Nodes'.
 
 Could be administrated by HTTP/REST-JSON service.
 
-> [SomeThings Node](https://github.com/unlevel-team/ST.Node)
+> [SomeThings Engines](https://github.com/unlevel-team/ST.Engines) [(wiki)](https://github.com/unlevel-team/ST.Engines/wiki)
 > 
-> [SomeThings Network](https://github.com/unlevel-team/ST.Network)
+> [SomeThings Network](https://github.com/unlevel-team/ST.Network) [(wiki)](https://github.com/unlevel-team/ST.Network/wiki)
+>
+> [SomeThings Node](https://github.com/unlevel-team/ST.Node) [(wiki)](https://github.com/unlevel-team/ST.Node/wiki)
+
 
 ## How to
 
