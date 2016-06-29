@@ -42,7 +42,10 @@ CLI (ctrl+C to exit)
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
 
-## Logic diagrams
+## Documents
+* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+### Logic diagrams
 
 [ST Server components diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKZl9UaTJGN2xhd2c/view?usp=sharing)
 
