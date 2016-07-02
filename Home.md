@@ -7,7 +7,7 @@ The ST Server is the part of the 'ST system' where 'ST Nodes' are connected.
 
 Use 'ST Network' for provide control messages to 'ST Nodes'.
 
-Could be administrated by HTTP/REST-JSON service.
+Could be managed by HTTP/REST-JSON service.
 
 > [SomeThings Engines](https://github.com/unlevel-team/ST.Engines) [(wiki)](https://github.com/unlevel-team/ST.Engines/wiki)
 > 
