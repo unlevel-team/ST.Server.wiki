@@ -3,7 +3,7 @@ Open source IoT network and framework...
 
 
 ## About ST Server 
-The ST Server is the part of the 'ST system' where 'ST Nodes' are connected.
+The 'ST Server' is the part of the 'ST system' where 'ST Nodes' are connected.
 
 Use 'ST Network' for provide control messages to 'ST Nodes'.
 
@@ -42,6 +42,8 @@ CLI (ctrl+C to exit)
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
 3. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+
+
 
 ## Documents
 * [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
