@@ -14,6 +14,10 @@ Could be managed by HTTP/REST-JSON service.
 > [SomeThings Network](https://github.com/unlevel-team/ST.Network) [(wiki)](https://github.com/unlevel-team/ST.Network/wiki)
 >
 > [SomeThings Node](https://github.com/unlevel-team/ST.Node) [(wiki)](https://github.com/unlevel-team/ST.Node/wiki)
+>
+> [SomeThings for Browsers](https://github.com/unlevel-team/st-forbrowser) [(wiki)](https://github.com/unlevel-team/st-forbrowser/wiki)
+>
+> [SomeThings Console application](https://github.com/unlevel-team/st-console-app) [(wiki)](https://github.com/unlevel-team/st-console-app/wiki)
 
 
 ## How to
