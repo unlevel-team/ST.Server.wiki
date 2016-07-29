@@ -259,3 +259,5 @@ Definition of protocol messages.
 
 * [macchina.io is a toolkit for building IoT applications in JavaScript and C++ (github.com)](https://github.com/macchina-io/macchina.io)
 
+* [Kaa open-source middleware platform for building, managing, and integrating connected products with the Internet of Everything. (github.com)](https://github.com/kaaproject/kaa)
+
