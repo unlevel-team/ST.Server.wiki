@@ -148,12 +148,12 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/ngn/Sensors/Node01.dummy01/options/
 
 * POST /ngn/Sensors/Node01.dummy01/options HTTP/1.1
+<pre>
+  Host: 127.0.0.1:5675
 
-  `Host: 127.0.0.1:5675`
+  Content-Type: application/json
 
-  `Content-Type: application/json`
-
-  `{
+  {
     "options": {
       "loopTime": 300,
       "engineOptions": {
@@ -162,7 +162,8 @@ Definition of protocol messages.
         "showDeltaTime": true
       }
     }
-  }`
+  }
+</pre>
 
 * http://127.0.0.1:5675/ngn/Sensors/Node01.dummy01/start/
 
@@ -176,7 +177,7 @@ Definition of protocol messages.
 
 * POST /ngn/Actuators/Node01.dummy01/options HTTP/1.1
 <pre>
-  `Host: 127.0.0.1:5675
+  Host: 127.0.0.1:5675
 
   Content-Type: application/json
 
@@ -189,8 +190,8 @@ Definition of protocol messages.
         "showDeltaTime": true
       }
     }
-  }`
-
+  }
+</pre>
 
 * http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/start/
 
@@ -213,18 +214,19 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy01
 
 * POST /Net/Nodes/Node01/options/dummy01 HTTP/1.1
+<pre>
+  Host: 127.0.0.1:5675
 
-  `Host: 127.0.0.1:5675`
+  Content-Type: application/json
 
-  `Content-Type: application/json`
-
-  `{
+  {
     "options": {
       "netLocation": "127.0.0.1",
       "socketPort": 5679,
       "loopTime": 123
     }
-  }`
+  }
+</pre>
 
 * http://127.0.0.1:5675/Net/Nodes/Node01/options/dummy02
 
