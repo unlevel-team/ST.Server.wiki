@@ -261,3 +261,4 @@ Definition of protocol messages.
 
 * [Kaa open-source middleware platform for building, managing, and integrating connected products with the Internet of Everything. (github.com)](https://github.com/kaaproject/kaa)
 
+* [Netbeast is an open source platform that allows to connect IoT devices regardless of anything. (github.com)](https://github.com/netbeast)
