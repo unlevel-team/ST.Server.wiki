@@ -257,3 +257,5 @@ Definition of protocol messages.
 
 * [IoT Eclipse.org - Open Source for IoT (iot.eclipse.org)](http://iot.eclipse.org/)
 
+* [macchina.io is a toolkit for building IoT applications in JavaScript and C++ (github.com)](https://github.com/macchina-io/macchina.io)
+
