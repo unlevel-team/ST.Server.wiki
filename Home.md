@@ -22,15 +22,20 @@ Could be managed by HTTP/REST-JSON service.
 
 ## How to
 
-1. Only sometimes... update required NodeJS modules 
+1. Install required NodeJS modules 
+ `npm install`
+
+ `npm install --production` for production environments... 
+
+2. Only sometimes... update required NodeJS modules 
  `npm update`
 
  `npm update --production` for production environments... 
 
-2. Update configuration (or not)
+3. Update configuration (or not)
 at `conf/serverconfig.json`
 
-3. `npm start`
+4. `npm start`
 CLI (ctrl+C to exit)
 
 * help: for Help
@@ -45,7 +50,9 @@ CLI (ctrl+C to exit)
 
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
-3. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+3. `npm run start` for run the ES5 code at `/lib_es5`
+
+4. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
 
 
 
@@ -168,12 +175,12 @@ Definition of protocol messages.
 * http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/options/
 
 * POST /ngn/Actuators/Node01.dummy01/options HTTP/1.1
+<pre>
+  `Host: 127.0.0.1:5675
 
-  `Host: 127.0.0.1:5675`
+  Content-Type: application/json
 
-  `Content-Type: application/json`
-
-  `{
+  {
     "options": {
       "loopTime": 150,
       "engineOptions": {
@@ -183,6 +190,7 @@ Definition of protocol messages.
       }
     }
   }`
+
 
 * http://127.0.0.1:5675/ngn/Actuators/Node01.dummy01/start/
 
