@@ -38,6 +38,14 @@ at `conf/serverconfig.json`
 4. `npm start`
 CLI (ctrl+C to exit)
 
+<pre>
+program arguments (with --)...
+
+- configfile
+  Configuration file for node
+  (ex: npm start --configfile conf/serverconfig-2.json)
+</pre>
+
 * help: for Help
 * nodeslist: for view the list of Nodes
 * sensorslist: for view the list of Sensors
