@@ -42,7 +42,7 @@ CLI (ctrl+C to exit)
 program arguments (with --)...
 
 - configfile
-  Configuration file for node
+  Configuration file for server
   (ex: npm start --configfile conf/serverconfig-2.json)
 </pre>
 
